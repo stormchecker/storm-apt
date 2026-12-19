@@ -1,0 +1,29 @@
+Origin: Storm
+Label: Storm APT Repository
+Suite: debian12-nightly
+Codename: debian12-nightly
+Date: Sat, 19 Dec 2026 08:27:27 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Storm model checker - debian12-nightly builds
+MD5Sum:
+ a06365d49714bcade74b31015d932b0b 635 main/binary-amd64/Packages
+ c7503ce54feb5e277bffdba48607b9c0 422 main/binary-amd64/Packages.gz
+ 57f8a4ce54e7359fc5cc600253be0018 163 main/binary-amd64/Release
+ f082fc4b4e70e80f119acfe4a944d722 635 main/binary-arm64/Packages
+ 5d5590d3a4ed1c0e8409716063e8f7b6 422 main/binary-arm64/Packages.gz
+ a0fe06beed057168d134398fbceac30e 163 main/binary-arm64/Release
+SHA1:
+ c713361459a60a9123b0bc72f8940d89cc2d942c 635 main/binary-amd64/Packages
+ 809e69bf863413f2c0f1f31611b8f8bf9e58b60a 422 main/binary-amd64/Packages.gz
+ 0c83d78559e4b43a632fe332f37c8304989ff081 163 main/binary-amd64/Release
+ 78fa49e9d7bd66dea152f94ad10eb115597b80d5 635 main/binary-arm64/Packages
+ abfa1530aae0baa651fff9199c6b53419055ee3f 422 main/binary-arm64/Packages.gz
+ 181f241275c54e104d95a829a7493020aac9857c 163 main/binary-arm64/Release
+SHA256:
+ a862e5423ff2273cd5b0566b7a397b69758101bc8d90b3adc6a6870b59d36261 635 main/binary-amd64/Packages
+ a1c94ca9b825e26829cad792bea36324087b5c452974d4ed923b1431cbfe53da 422 main/binary-amd64/Packages.gz
+ 67693bed1dc50ea33dcf2692401d2446c24f0ed1b9808de434486ffc6295507c 163 main/binary-amd64/Release
+ 63410fd6f485c433cef0b354661256513335e6dbfe25c883f43949afd056fc8e 635 main/binary-arm64/Packages
+ 3048a23f54737af8136b67eaa9d7909bd3abb2ca51fede568ea6a86b92600fe8 422 main/binary-arm64/Packages.gz
+ 7ee4188a54da0b65bb6b762e0aa3d047f63a0569cd5ee507fa745b7c9953936f 163 main/binary-arm64/Release
