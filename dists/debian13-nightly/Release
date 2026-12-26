@@ -1,0 +1,29 @@
+Origin: Storm
+Label: Storm APT Repository
+Suite: debian13-nightly
+Codename: debian13-nightly
+Date: Sat, 26 Dec 2026 09:14:50 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Storm model checker - debian13-nightly builds
+MD5Sum:
+ d68d836ff332a7cd6fe57632ef6bd8db 635 main/binary-amd64/Packages
+ ed170ac65adf07012e818c2e85cbfeb7 422 main/binary-amd64/Packages.gz
+ 306d6a1beea7c1483b8cb2ec631c1a05 163 main/binary-amd64/Release
+ 03031209c97628ba03c16d7de517bffb 635 main/binary-arm64/Packages
+ 0449eba25845ec77a0a8762e772a9dd5 422 main/binary-arm64/Packages.gz
+ 48b637b2ac725939577cd4aa6c3b8072 163 main/binary-arm64/Release
+SHA1:
+ d19e86498b795c50fd778175a166e91d07f5303d 635 main/binary-amd64/Packages
+ 9be6dca52408c405329da2f970d14221f3c2cf75 422 main/binary-amd64/Packages.gz
+ 370059b8faf480dcfb75a85b193fa7217c2f7c41 163 main/binary-amd64/Release
+ 67bdd5bb1b23a4ffca01d7c123d8359e1bcb8793 635 main/binary-arm64/Packages
+ 54a964c3920d70db97fc0a545887a060e905027d 422 main/binary-arm64/Packages.gz
+ 76d960f9bf0350c15576242936d1867b5136abf5 163 main/binary-arm64/Release
+SHA256:
+ 5a9a9e53f68da7a2e6da225e74be3be4b129a0d9a81a011b19bc6f0c43674f46 635 main/binary-amd64/Packages
+ eff83a7b990df2812749cd3cea3857e158bad1bfb484abdb22bd037d61796cd4 422 main/binary-amd64/Packages.gz
+ 4511c3e8ebb2e2e0c5ae6ea15555165fde28a4fb6ac520aabfd6ba6c5d59e008 163 main/binary-amd64/Release
+ fbf187f44ae86d0d2596e074c3a2e8e9adb81e35efa24b851bbf12a7dd502316 635 main/binary-arm64/Packages
+ 14b96035b3585f3160281d0ff68b30685bbc2bb95cecf59b38043950f37c20e2 422 main/binary-arm64/Packages.gz
+ 1ddf81dd8810d728551aa345a43b7278daf820544e0469df87bdbed901f90860 163 main/binary-arm64/Release
