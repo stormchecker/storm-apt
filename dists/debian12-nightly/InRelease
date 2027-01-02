@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Storm
+Label: Storm APT Repository
+Suite: debian12-nightly
+Codename: debian12-nightly
+Date: Sat, 02 Jan 2027 09:40:52 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Storm model checker - debian12-nightly builds
+MD5Sum:
+ fa56d76dff13f9daa5474195c8b39959 635 main/binary-amd64/Packages
+ cc9d52328e4a28eb33023e3cfb25de25 422 main/binary-amd64/Packages.gz
+ 57f8a4ce54e7359fc5cc600253be0018 163 main/binary-amd64/Release
+ 990ce9ec079ce515c44354f2ff926547 635 main/binary-arm64/Packages
+ d249cc7509d8e4115c1ccefde25b6b4a 422 main/binary-arm64/Packages.gz
+ a0fe06beed057168d134398fbceac30e 163 main/binary-arm64/Release
+SHA1:
+ 52586b3f9ae71fa3c43eb9e1e325bf13dc9f8f07 635 main/binary-amd64/Packages
+ 504034a6e1fb36f5a09946850425d559b2c1e17f 422 main/binary-amd64/Packages.gz
+ 0c83d78559e4b43a632fe332f37c8304989ff081 163 main/binary-amd64/Release
+ 59492a65ab0fd7e49ea0b0d36f5d670c0b23de10 635 main/binary-arm64/Packages
+ 40d701ff455c8e989206210d60a568452f45ef8d 422 main/binary-arm64/Packages.gz
+ 181f241275c54e104d95a829a7493020aac9857c 163 main/binary-arm64/Release
+SHA256:
+ 24afa3577e9900f1b4d1a1231b69672ab3feb6ba33fe4e19d133b14c56a21d99 635 main/binary-amd64/Packages
+ 87558cbe9c3cc72960135f91aa0dd09df0601b3573d2b124d6d7ddcabd4de5c9 422 main/binary-amd64/Packages.gz
+ 67693bed1dc50ea33dcf2692401d2446c24f0ed1b9808de434486ffc6295507c 163 main/binary-amd64/Release
+ 6704d69bb5370f0687b60e3ac711830d614a862af3f70c2c86d0fcb4910a8896 635 main/binary-arm64/Packages
+ 02bd6f13f8d38ca508bcf8fa76de83b884dd71f6128d0c02f51cef3c1092b3d2 422 main/binary-arm64/Packages.gz
+ 7ee4188a54da0b65bb6b762e0aa3d047f63a0569cd5ee507fa745b7c9953936f 163 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE/ROAjgWHXEnHHvL3+0voCjsIhI0FAms4xiQACgkQ+0voCjsI
+hI2vBg//S7oPIkeOC9Z3L6h4SDJ+1WTylsO0AVjNrWfBU7MnhItbZwqPqop6KrD9
+ZzOHFKYEll/ZFyAGJfLz2BZNypjD7UQEbs8G31fksuyP8hEdkLf93HkHEAnGRuQi
+C0CO0gJvyAR9PL9lBJVKB7/A9vyWfIO37Z1A/eASYVcC61jWL0s/6oYiJoquiEQ7
+WeeSe+SyYt2lEe+7Fz7eqHSW8fU3SYdWuGczh8ObovtkJVJ7I8Rfijy21yAFSNgE
+ojj7YRCPyUUDVe7Ts922Cy9oUnLkPSjZHZnaIWyUp1FzHMC6AoQ0P5LGqCHCzCTD
+JWGJjVfOgpaAmg4IwZX7gHEjsIG6ahEw5BYqDJVinSC5ZA+3j/D//flqkOo1WUy2
+wVWt32a1m2uAp2MWlvJOlmn6u9BEMTtRS4AsUHYtF/5Vi7bUSib6OqOHzyp38Yyp
+gW4ff+WLh33re5A9VqeZHu8UkOSBdgsg8AyF5Gu27cbArqroXg7NWYLIhhf6PKO3
+1V1HYawsVucaJBF8y+W5NJ73uYdbmmAIfeGx94GxGQFEayiYqSfhk2qG+0vnfv9i
+s2vKWkwcW1Yb0GMhg3FxmZdml81wwdbZfi6k8c/SkZokpyQi90ve9bSqW4xi6sm8
+ntgQLqbimN0AO9I26CMGiotJ/U/FBn4jjh4XP2UEelAg72k76A8=
+=pRXi
+-----END PGP SIGNATURE-----

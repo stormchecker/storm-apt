@@ -1,0 +1,16 @@
+Package: storm
+Architecture: arm64
+Depends: libarchive-dev, libboost-dev, libcln-dev, libginac-dev, libglpk-dev, libgmp-dev, libxerces-c-dev, libz3-dev
+Priority: optional
+Section: devel
+Filename: pool/main/s/storm/storm_2.0.0~nightly20270102-debian13_arm64.deb
+Size: 32801068
+SHA256: 8db5d455eb75ead1058b21fa48455f4d3f33cd8dc61f607823dea31d1e677305
+SHA1: 55ae9295f36fa079549697b442fcca8bbc99a985
+MD5sum: f8474b223f5f095d8dc6eb0e597ea140
+Description: Storm - A Modern Probabilistic Model Checker
+Homepage: https://www.stormchecker.org
+Maintainer: support@stormchecker.org
+Version: 2.0.0~nightly20270102-debian13
+Installed-Size: 219252
+
